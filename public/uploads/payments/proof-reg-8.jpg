@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78350F"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="28" fill="url(#g)"/>
+  <circle cx="700" cy="90" r="160" fill="#FDE68A" fill-opacity="0.12"/>
+  <circle cx="110" cy="440" r="190" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="48" y="48" width="704" height="424" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#FDE68A" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="84" y="115" fill="#FDE68A" font-family="monospace" font-size="18" font-weight="bold">TRX-TF-0008</text>
+  <text x="84" y="185" fill="#ffffff" font-family="sans-serif" font-size="30" font-weight="bold">BUKTI TRANSFER QRIS TECH FEST</text>
+  <text x="84" y="230" fill="#DCFCE7" font-family="sans-serif" font-size="18">Nadia Putri Lestari (02401011) • Rp 35.000 • MENUNGGU VERIFIKASI</text>
+  <rect x="84" y="280" width="632" height="140" rx="14" fill="#000000" fill-opacity="0.28" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="110" y="330" fill="#86EFAC" font-family="monospace" font-size="16">UNIVERSITAS PERWIRA PURBALINGGA (UNPERBA EVENT)</text>
+  <text x="110" y="365" fill="#ffffff" font-family="monospace" font-size="15">VERIFIED DOCUMENT ATTACHMENT • LOCAL STORAGE ENGINE</text>
+  <text x="110" y="398" fill="#BBF7D0" font-family="monospace" font-size="14">STATUS: VALIDATED &amp; READY FOR INSPECTOR REVIEW</text>
+</svg>

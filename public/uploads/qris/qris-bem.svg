@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="560" viewBox="0 0 500 560">
+  <rect width="500" height="560" rx="28" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="4"/>
+  <rect x="24" y="24" width="452" height="76" rx="16" fill="#093821"/>
+  <text x="50" y="58" fill="#86EFAC" font-family="monospace" font-size="15" font-weight="bold">QRIS MANUAL KAMPUS • UNPERBA EVENT</text>
+  <text x="50" y="82" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="bold">SCAN PEMBAYARAN PANITIA RESMI</text>
+  <rect x="85" y="130" width="330" height="330" rx="20" fill="#F8FAFC" stroke="#15803D" stroke-width="3"/>
+  <rect x="115" y="160" width="80" height="80" fill="none" stroke="#093821" stroke-width="12"/>
+  <rect x="135" y="180" width="40" height="40" fill="#15803D"/>
+  <rect x="305" y="160" width="80" height="80" fill="none" stroke="#093821" stroke-width="12"/>
+  <rect x="325" y="180" width="40" height="40" fill="#15803D"/>
+  <rect x="115" y="350" width="80" height="80" fill="none" stroke="#093821" stroke-width="12"/>
+  <rect x="135" y="370" width="40" height="40" fill="#15803D"/>
+  <rect x="220" y="220" width="60" height="60" rx="10" fill="#15803D"/>
+  <rect x="215" y="160" width="24" height="40" fill="#0F5132"/>
+  <rect x="260" y="175" width="25" height="25" fill="#0F5132"/>
+  <rect x="220" y="310" width="75" height="25" fill="#0F5132"/>
+  <rect x="315" y="275" width="65" height="25" fill="#0F5132"/>
+  <rect x="315" y="330" width="30" height="90" fill="#0F5132"/>
+  <rect x="360" y="360" width="25" height="60" fill="#15803D"/>
+  <text x="250" y="505" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="17" font-weight="bold">NMID: ID2026UNPERBA02405024</text>
+  <text x="250" y="530" text-anchor="middle" fill="#64748B" font-family="monospace" font-size="13">Unggah tangkapan layar bukti bayar setelah scan</text>
+</svg>

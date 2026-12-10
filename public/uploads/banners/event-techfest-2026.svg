@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#052E16"/>
+      <stop offset="55%" stop-color="#0F5132"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#052E16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#86EFAC" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <!-- Architectural Isometric Tech Accents -->
+  <g stroke="#86EFAC" stroke-opacity="0.14" stroke-width="1.5" fill="none">
+    <circle cx="960" cy="180" r="240"/>
+    <circle cx="960" cy="180" r="165"/>
+    <circle cx="960" cy="180" r="95"/>
+    <path d="M 0 470 Q 380 340 760 440 T 1200 390"/>
+    <path d="M 0 510 Q 420 390 800 480 T 1200 430"/>
+  </g>
+  <rect x="760" y="96" width="340" height="220" rx="26" fill="url(#ribbon1)" stroke="#86EFAC" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="794" y="152" fill="#86EFAC" font-family="monospace" font-size="18" font-weight="700">HMIF UNPERBA • 2026</text>
+  <text x="794" y="200" fill="#FFFFFF" font-family="sans-serif" font-size="26" font-weight="800">Next.js &amp; UI/UX</text>
+  <text x="794" y="236" fill="#D1FAE5" font-family="sans-serif" font-size="20" font-weight="600">Live Coding Bootcamp</text>
+  <rect x="794" y="262" width="160" height="30" rx="15" fill="#10B981" fill-opacity="0.32" stroke="#86EFAC" stroke-opacity="0.5"/>
+  <text x="816" y="282" fill="#ECFDF5" font-family="monospace" font-size="14" font-weight="700">4 DESEMBER 2026</text>
+  <!-- Editorial Title Left -->
+  <text x="64" y="260" fill="#86EFAC" font-family="monospace" font-size="20" font-weight="700" letter-spacing="3">FESTIVAL TEKNOLOGI TAHUNAN</text>
+  <text x="64" y="330" fill="#FFFFFF" font-family="sans-serif" font-size="56" font-weight="800">UNPERBA Tech Fest</text>
+  <text x="64" y="395" fill="#A7F3D0" font-family="sans-serif" font-size="46" font-weight="800">&amp; Web Dev Bootcamp</text>
+  <text x="64" y="458" fill="#D1FAE5" font-family="sans-serif" font-size="22" opacity="0.9">Auditorium &amp; Lab Komputer Fakultas Sains dan Teknik UNPERBA</text>
+</svg>

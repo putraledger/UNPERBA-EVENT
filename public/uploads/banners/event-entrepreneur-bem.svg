@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C1917"/>
+      <stop offset="50%" stop-color="#14532D"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="76%" cy="24%" r="55%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#15803D" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1C1917" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg3)"/>
+  <rect width="1200" height="630" fill="url(#glow3)"/>
+  <g stroke="#FDE68A" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <circle cx="940" cy="210" r="210"/>
+    <circle cx="940" cy="210" r="135"/>
+    <path d="M 0 510 Q 450 400 900 490 T 1200 440"/>
+  </g>
+  <text x="840" y="200" fill="#FDE68A" font-family="monospace" font-size="18" font-weight="700">BEM UNPERBA</text>
+  <text x="840" y="242" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="800">Perwira Muda 2026</text>
+  <text x="64" y="255" fill="#FDE68A" font-family="monospace" font-size="20" font-weight="700" letter-spacing="3">SEMINAR KEPEMIMPINAN KAMPUS</text>
+  <text x="64" y="325" fill="#FFFFFF" font-family="sans-serif" font-size="52" font-weight="800">Leadership &amp; Startup</text>
+  <text x="64" y="388" fill="#FEF08A" font-family="sans-serif" font-size="44" font-weight="800">Entrepreneur Perwira</text>
+  <text x="64" y="452" fill="#FEF3C7" font-family="sans-serif" font-size="22" opacity="0.9">Aula Utama Universitas Perwira Purbalingga</text>
+</svg>

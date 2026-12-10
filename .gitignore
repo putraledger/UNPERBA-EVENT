@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+build/
+
+.env
+.env.local
+.env.*.local
+
+*.log
+npm-debug.log*
+tsconfig.tsbuildinfo
+
+.DS_Store
+Thumbs.db

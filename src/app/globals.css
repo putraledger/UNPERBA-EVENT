@@ -1,0 +1,778 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --canvas-base: #f4f5f7;
+  --emerald-brand: #15803d;
+  --emerald-deep: #0f5132;
+  --emerald-pine: #093821;
+  --emerald-mint: #dcfce7;
+  --emerald-highlight: #86efac;
+}
+
+html[data-theme="dark"] {
+  --canvas-base: #0c0e10;
+}
+
+body {
+  background-color: var(--canvas-base);
+  color: #0f172a;
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+html[data-theme="dark"] body {
+  color: #f4f4f5;
+}
+
+/* ========================================================================== */
+/* ULTRA-CLEAN NEUTRAL CANVAS & APPLE macOS TAHOE SCENIC BACKDROP             */
+/* ========================================================================== */
+
+.canvas-bg {
+  background-color: var(--canvas-base);
+  background-image: radial-gradient(
+    rgba(15, 23, 42, 0.032) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+html[data-theme="dark"] .canvas-bg {
+  background-color: #0c0e10;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+/* Scenic Mountain Horizon Wallpaper Mode (Default — Apple macOS Tahoe Style) */
+html[data-backdrop="wallpaper"] .canvas-bg {
+  background-color: #dfe8e4;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.34) 0%,
+      rgba(255, 255, 255, 0.12) 48%,
+      rgba(240, 246, 243, 0.16) 100%
+    ),
+    url("/images/backdrop-tahoe-light.jpg");
+  background-size: cover, cover;
+  background-position: center, center;
+  background-attachment: fixed, fixed;
+  background-repeat: no-repeat, no-repeat;
+}
+
+html[data-theme="dark"][data-backdrop="wallpaper"] .canvas-bg {
+  background-color: #090d0f;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(8, 12, 14, 0.36) 0%,
+      rgba(8, 12, 14, 0.16) 50%,
+      rgba(8, 12, 14, 0.32) 100%
+    ),
+    url("/images/backdrop-tahoe-dark.jpg");
+  background-size: cover, cover;
+  background-position: center, center;
+  background-attachment: fixed, fixed;
+  background-repeat: no-repeat, no-repeat;
+}
+
+/* Calibrated Higher-Transparency Liquid Glass Over Scenic Wallpaper */
+html[data-backdrop="wallpaper"] .lq-glass--prism > .lq-layer--tint {
+  background: linear-gradient(
+    140deg,
+    rgba(255, 255, 255, 0.52) 0%,
+    rgba(255, 255, 255, 0.28) 52%,
+    rgba(255, 255, 255, 0.44) 100%
+  );
+}
+
+html[data-backdrop="wallpaper"] .lq-glass--clear > .lq-layer--tint {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.46) 0%,
+    rgba(255, 255, 255, 0.24) 100%
+  );
+}
+
+html[data-backdrop="wallpaper"] .liquid-glass-card {
+  background: linear-gradient(
+    142deg,
+    rgba(255, 255, 255, 0.64) 0%,
+    rgba(255, 255, 255, 0.44) 55%,
+    rgba(255, 255, 255, 0.56) 100%
+  );
+  backdrop-filter: blur(20px) saturate(200%) brightness(1.03);
+  -webkit-backdrop-filter: blur(20px) saturate(200%) brightness(1.03);
+}
+
+html[data-backdrop="wallpaper"] .liquid-glass-island {
+  background: linear-gradient(
+    140deg,
+    rgba(255, 255, 255, 0.58) 0%,
+    rgba(255, 255, 255, 0.36) 55%,
+    rgba(255, 255, 255, 0.5) 100%
+  );
+  backdrop-filter: blur(22px) saturate(205%) brightness(1.03);
+  -webkit-backdrop-filter: blur(22px) saturate(205%) brightness(1.03);
+}
+
+html[data-theme="dark"][data-backdrop="wallpaper"] .lq-glass--prism > .lq-layer--tint {
+  background: linear-gradient(
+    140deg,
+    rgba(26, 30, 36, 0.54) 0%,
+    rgba(14, 17, 21, 0.36) 52%,
+    rgba(24, 28, 34, 0.48) 100%
+  );
+}
+
+html[data-theme="dark"][data-backdrop="wallpaper"] .lq-glass--clear > .lq-layer--tint {
+  background: linear-gradient(
+    135deg,
+    rgba(26, 30, 36, 0.5) 0%,
+    rgba(14, 17, 21, 0.32) 100%
+  );
+}
+
+html[data-theme="dark"][data-backdrop="wallpaper"] .liquid-glass-card {
+  background: linear-gradient(
+    142deg,
+    rgba(24, 28, 34, 0.64) 0%,
+    rgba(14, 17, 21, 0.48) 55%,
+    rgba(22, 26, 32, 0.58) 100%
+  );
+  backdrop-filter: blur(20px) saturate(195%);
+  -webkit-backdrop-filter: blur(20px) saturate(195%);
+}
+
+html[data-theme="dark"][data-backdrop="wallpaper"] .liquid-glass-island {
+  background: linear-gradient(
+    140deg,
+    rgba(24, 28, 34, 0.6) 0%,
+    rgba(14, 17, 21, 0.44) 55%,
+    rgba(22, 26, 32, 0.54) 100%
+  );
+  backdrop-filter: blur(22px) saturate(200%);
+  -webkit-backdrop-filter: blur(22px) saturate(200%);
+}
+
+/* Ticket Cutout Notches: Cleanly Hidden Over Photographic Wallpaper so No Solid Circles Float */
+.ticket-notch {
+  background-color: var(--canvas-base);
+  transition: opacity 0.2s ease;
+}
+
+html[data-backdrop="wallpaper"] .ticket-notch {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-backdrop="wallpaper"] .progressive-top-veil {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.42) 0%,
+    rgba(255, 255, 255, 0.12) 60%,
+    transparent 100%
+  );
+}
+
+html[data-theme="dark"][data-backdrop="wallpaper"] .progressive-top-veil {
+  background: linear-gradient(
+    to bottom,
+    rgba(9, 13, 15, 0.52) 0%,
+    rgba(9, 13, 15, 0.16) 60%,
+    transparent 100%
+  );
+}
+
+/* ========================================================================== */
+/* AUTHENTIC iOS 26 LIQUID GLASS LAYER ENGINE (<LiquidGlass />)               */
+/* Inspired by liqui.design + samasante/liquid-glass + rdev/liquid-glass-react*/
+/* ========================================================================== */
+
+@layer components {
+  .lq-glass {
+    position: relative;
+    isolation: isolate;
+    transform: translateZ(0);
+  }
+}
+
+.lq-layer {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* --- Material 1: REGULAR (Frosted Legible Glass for Cards, Forms, Modals) --- */
+.lq-glass--regular > .lq-layer--frost {
+  z-index: 0;
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+}
+
+.lq-glass--regular > .lq-layer--refract {
+  z-index: 0;
+}
+
+.lq-glass--regular > .lq-layer--tint {
+  z-index: 1;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(255, 255, 255, 0.54) 55%,
+    rgba(255, 255, 255, 0.64) 100%
+  );
+}
+
+.lq-glass--regular {
+  box-shadow:
+    0 0 0 0.5px rgba(15, 23, 42, 0.08),
+    0 14px 36px -10px rgba(15, 23, 42, 0.09),
+    0 2px 6px -1px rgba(15, 23, 42, 0.04);
+}
+
+/* --- Material 2: PRISM (Cut-Crystal Directional Key Light for Hero/Login) --- */
+.lq-glass--prism > .lq-layer--frost {
+  z-index: 0;
+  backdrop-filter: blur(16px) saturate(190%) brightness(1.02);
+  -webkit-backdrop-filter: blur(16px) saturate(190%) brightness(1.02);
+}
+
+.lq-glass--prism > .lq-layer--refract {
+  z-index: 0;
+}
+
+.lq-glass--prism > .lq-layer--tint {
+  z-index: 1;
+  background: linear-gradient(
+    140deg,
+    rgba(255, 255, 255, 0.64) 0%,
+    rgba(255, 255, 255, 0.36) 50%,
+    rgba(255, 255, 255, 0.56) 100%
+  );
+}
+
+.lq-glass--prism {
+  box-shadow:
+    0 0 0 0.5px rgba(15, 23, 42, 0.1),
+    0 22px 50px -14px rgba(15, 23, 42, 0.14),
+    0 4px 12px -2px rgba(15, 23, 42, 0.05);
+}
+
+/* --- Material 3: CLEAR (Ultra-Transparent Optical Lens for Nav Docks & Overlays) --- */
+.lq-glass--clear > .lq-layer--frost {
+  z-index: 0;
+  backdrop-filter: blur(10px) saturate(185%);
+  -webkit-backdrop-filter: blur(10px) saturate(185%);
+}
+
+.lq-glass--clear > .lq-layer--refract {
+  z-index: 0;
+}
+
+.lq-glass--clear > .lq-layer--tint {
+  z-index: 1;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.56) 0%,
+    rgba(255, 255, 255, 0.34) 100%
+  );
+}
+
+.lq-glass--clear {
+  box-shadow:
+    0 0 0 0.5px rgba(15, 23, 42, 0.09),
+    0 12px 30px -8px rgba(15, 23, 42, 0.11),
+    0 2px 6px -1px rgba(15, 23, 42, 0.04);
+}
+
+/* --- Directional Mask-Composite Specular Rim (Light Mode) --- */
+.lq-layer--rim {
+  z-index: 2;
+  box-shadow:
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.96),
+    inset 1px 0 0.5px 0 rgba(255, 255, 255, 0.72),
+    inset 0 -1px 1px 0 rgba(15, 23, 42, 0.06);
+  transition: opacity 0.25s ease;
+}
+
+.lq-layer--rim::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.25px;
+  background: linear-gradient(
+    var(--lq-rim-angle, 135deg),
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(255, 255, 255, 0.35) 35%,
+    rgba(15, 23, 42, 0.08) 65%,
+    rgba(255, 255, 255, 0.85) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* --- DARK MODE: NEUTRAL OBSIDIAN CRYSTAL (No Neon Green Wash!) --- */
+html[data-theme="dark"] .lq-glass--regular > .lq-layer--tint {
+  background: linear-gradient(
+    135deg,
+    rgba(30, 33, 38, 0.74) 0%,
+    rgba(20, 22, 26, 0.58) 55%,
+    rgba(28, 31, 36, 0.68) 100%
+  );
+}
+
+html[data-theme="dark"] .lq-glass--prism > .lq-layer--tint {
+  background: linear-gradient(
+    140deg,
+    rgba(34, 38, 44, 0.66) 0%,
+    rgba(18, 20, 24, 0.44) 50%,
+    rgba(30, 34, 40, 0.6) 100%
+  );
+}
+
+html[data-theme="dark"] .lq-glass--clear > .lq-layer--tint {
+  background: linear-gradient(
+    135deg,
+    rgba(32, 35, 41, 0.62) 0%,
+    rgba(18, 20, 24, 0.42) 100%
+  );
+}
+
+html[data-theme="dark"] .lq-glass--regular,
+html[data-theme="dark"] .lq-glass--prism,
+html[data-theme="dark"] .lq-glass--clear {
+  box-shadow:
+    0 0 0 0.5px rgba(255, 255, 255, 0.14),
+    0 22px 50px -12px rgba(0, 0, 0, 0.65),
+    0 4px 12px -2px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] .lq-layer--rim {
+  box-shadow:
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.28),
+    inset 1px 0 0.5px 0 rgba(255, 255, 255, 0.16),
+    inset 0 -1px 1px 0 rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .lq-layer--rim::after {
+  background: linear-gradient(
+    var(--lq-rim-angle, 135deg),
+    rgba(255, 255, 255, 0.42) 0%,
+    rgba(255, 255, 255, 0.12) 38%,
+    rgba(255, 255, 255, 0.04) 65%,
+    rgba(255, 255, 255, 0.26) 100%
+  );
+}
+
+/* ========================================================================== */
+/* UNIFIED PRISM CRYSTAL UTILITIES (100% Consistent With Login Across Pages!) */
+/* ========================================================================== */
+
+@layer components {
+  .liquid-glass-island {
+    position: relative;
+    isolation: isolate;
+    background: linear-gradient(
+      140deg,
+      rgba(255, 255, 255, 0.72) 0%,
+      rgba(255, 255, 255, 0.46) 52%,
+      rgba(255, 255, 255, 0.64) 100%
+    );
+    backdrop-filter: blur(18px) saturate(185%) brightness(1.02);
+    -webkit-backdrop-filter: blur(18px) saturate(185%) brightness(1.02);
+    box-shadow:
+      0 0 0 0.5px rgba(15, 23, 42, 0.095),
+      0 18px 42px -12px rgba(15, 23, 42, 0.11),
+      0 3px 8px -2px rgba(15, 23, 42, 0.045),
+      inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.96),
+      inset 1px 0 0.5px 0 rgba(255, 255, 255, 0.72),
+      inset 0 -1px 1px 0 rgba(15, 23, 42, 0.05);
+  }
+
+  .liquid-glass-card {
+    position: relative;
+    isolation: isolate;
+    background: linear-gradient(
+      142deg,
+      rgba(255, 255, 255, 0.78) 0%,
+      rgba(255, 255, 255, 0.56) 54%,
+      rgba(255, 255, 255, 0.7) 100%
+    );
+    backdrop-filter: blur(16px) saturate(180%) brightness(1.02);
+    -webkit-backdrop-filter: blur(16px) saturate(180%) brightness(1.02);
+    box-shadow:
+      0 0 0 0.5px rgba(15, 23, 42, 0.085),
+      0 16px 38px -12px rgba(15, 23, 42, 0.1),
+      0 2px 7px -1px rgba(15, 23, 42, 0.04),
+      inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.96),
+      inset 1px 0 0.5px 0 rgba(255, 255, 255, 0.72),
+      inset 0 -1px 1px 0 rgba(15, 23, 42, 0.045);
+    transition:
+      transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.liquid-glass-island::after,
+.liquid-glass-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.25px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(255, 255, 255, 0.36) 36%,
+    rgba(15, 23, 42, 0.075) 66%,
+    rgba(255, 255, 255, 0.84) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+html[data-theme="dark"] .liquid-glass-island {
+  background: linear-gradient(
+    140deg,
+    rgba(32, 36, 42, 0.76) 0%,
+    rgba(18, 20, 24, 0.56) 52%,
+    rgba(28, 32, 38, 0.7) 100%
+  );
+  backdrop-filter: blur(18px) saturate(185%);
+  -webkit-backdrop-filter: blur(18px) saturate(185%);
+  box-shadow:
+    0 0 0 0.5px rgba(255, 255, 255, 0.14),
+    0 20px 46px -12px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.24),
+    inset 0 -1px 1px 0 rgba(0, 0, 0, 0.45);
+}
+
+.liquid-glass-card:hover {
+  box-shadow:
+    0 0 0 0.5px rgba(21, 128, 61, 0.22),
+    0 22px 46px -12px rgba(15, 23, 42, 0.13),
+    0 4px 12px -2px rgba(15, 23, 42, 0.05),
+    inset 0 1px 1px 0 rgba(255, 255, 255, 1);
+}
+
+html[data-theme="dark"] .liquid-glass-card {
+  background: linear-gradient(
+    142deg,
+    rgba(28, 31, 37, 0.8) 0%,
+    rgba(18, 20, 24, 0.64) 55%,
+    rgba(26, 29, 35, 0.74) 100%
+  );
+  box-shadow:
+    0 0 0 0.5px rgba(255, 255, 255, 0.13),
+    0 20px 44px -12px rgba(0, 0, 0, 0.62),
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 1px 0 rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] .liquid-glass-island::after,
+html[data-theme="dark"] .liquid-glass-card::after {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.4) 0%,
+    rgba(255, 255, 255, 0.12) 38%,
+    rgba(255, 255, 255, 0.04) 65%,
+    rgba(255, 255, 255, 0.24) 100%
+  );
+}
+
+/* Progressive Scroll Edge Veil Under Sticky Glass Header */
+.progressive-top-veil {
+  background: linear-gradient(
+    to bottom,
+    rgba(244, 245, 247, 0.82) 0%,
+    rgba(244, 245, 247, 0.35) 55%,
+    transparent 100%
+  );
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
+}
+
+html[data-theme="dark"] .progressive-top-veil {
+  background: linear-gradient(
+    to bottom,
+    rgba(12, 14, 16, 0.84) 0%,
+    rgba(12, 14, 16, 0.36) 55%,
+    transparent 100%
+  );
+}
+
+/* Tier-3: Recessed Frosted Glass Well (Clean Neutral Section Tray) */
+.glass-well {
+  background: rgba(15, 23, 42, 0.032);
+  border: 1px solid rgba(15, 23, 42, 0.085);
+  border-radius: 1rem;
+  box-shadow:
+    inset 0 1.5px 3px 0 rgba(15, 23, 42, 0.045),
+    0 1px 0 0 rgba(255, 255, 255, 0.85);
+}
+
+html[data-theme="dark"] .glass-well {
+  background: rgba(0, 0, 0, 0.32);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    inset 0 1.5px 4px 0 rgba(0, 0, 0, 0.45),
+    0 1px 0 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Tier-4: High-Contrast Tactile Glass Input / Select / Textarea */
+.glass-input {
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.65);
+  color: #0f172a;
+  box-shadow:
+    inset 0 1px 2px rgba(15, 23, 42, 0.045),
+    0 1px 0 rgba(255, 255, 255, 0.9);
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.glass-input::placeholder {
+  color: #64748b;
+  opacity: 0.85;
+}
+
+.glass-input:hover:not(:disabled) {
+  border-color: rgba(100, 116, 139, 0.9);
+  background-color: #ffffff;
+}
+
+.glass-input:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #15803d;
+  box-shadow:
+    0 0 0 3.5px rgba(21, 128, 61, 0.16),
+    inset 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+html[data-theme="dark"] .glass-input {
+  background-color: rgba(17, 19, 23, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f4f4f5;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .glass-input::placeholder {
+  color: #a1a1aa;
+  opacity: 0.7;
+}
+
+html[data-theme="dark"] .glass-input:hover:not(:disabled) {
+  border-color: rgba(255, 255, 255, 0.28);
+  background-color: rgba(22, 25, 30, 0.96);
+}
+
+html[data-theme="dark"] .glass-input:focus {
+  background-color: #16191e;
+  border-color: #22c55e;
+  box-shadow: 0 0 0 3.5px rgba(34, 197, 94, 0.22);
+}
+
+html[data-theme="dark"] select.glass-input option {
+  background-color: #14161a;
+  color: #f4f4f5;
+}
+
+/* Explicit Field Label Above Inputs (In @layer components so Tailwind flex utilities win) */
+@layer components {
+  .glass-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1e293b;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.3rem;
+  }
+}
+
+html[data-theme="dark"] .glass-label {
+  color: #e4e4e7;
+}
+
+/* Clean Neutral Dark Mode Text & Surface Adaptation */
+html[data-theme="dark"] .text-slate-900,
+html[data-theme="dark"] .text-slate-950 {
+  color: #fafafa !important;
+}
+html[data-theme="dark"] .text-slate-800,
+html[data-theme="dark"] .text-slate-700 {
+  color: #e4e4e7 !important;
+}
+html[data-theme="dark"] .text-slate-600,
+html[data-theme="dark"] .text-slate-500 {
+  color: #a1a1aa !important;
+}
+html[data-theme="dark"] .text-unperba-deep {
+  color: #86efac !important;
+}
+html[data-theme="dark"] .text-unperba-emerald {
+  color: #4ade80 !important;
+}
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .bg-white\/95,
+html[data-theme="dark"] .bg-white\/90,
+html[data-theme="dark"] .bg-white\/85,
+html[data-theme="dark"] .bg-white\/80,
+html[data-theme="dark"] .bg-white\/75,
+html[data-theme="dark"] .bg-white\/70,
+html[data-theme="dark"] .bg-white\/65,
+html[data-theme="dark"] .bg-white\/60,
+html[data-theme="dark"] .bg-white\/40 {
+  background-color: rgba(28, 31, 36, 0.78) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+html[data-theme="dark"] .bg-slate-50,
+html[data-theme="dark"] .bg-slate-100,
+html[data-theme="dark"] .bg-slate-100\/80,
+html[data-theme="dark"] .bg-slate-200\/70,
+html[data-theme="dark"] .bg-slate-200\/80,
+html[data-theme="dark"] .bg-slate-200\/90 {
+  background-color: rgba(20, 22, 26, 0.84) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+html[data-theme="dark"] .bg-unperba-mint,
+html[data-theme="dark"] .bg-unperba-mint\/95,
+html[data-theme="dark"] .bg-unperba-mint\/90,
+html[data-theme="dark"] .bg-unperba-mint\/80,
+html[data-theme="dark"] .bg-unperba-mint\/70,
+html[data-theme="dark"] .bg-unperba-mint\/60 {
+  background-color: rgba(21, 128, 61, 0.28) !important;
+  border-color: rgba(74, 222, 128, 0.32) !important;
+}
+
+/* Tier-1: Dark Liquid Glass (Student Pass on Dark Emerald Panel) */
+.dark-glass-card {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.16) 0%,
+    rgba(255, 255, 255, 0.05) 55%,
+    rgba(134, 239, 172, 0.1) 100%
+  );
+  backdrop-filter: blur(24px) saturate(190%);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    0 24px 48px -12px rgba(0, 0, 0, 0.42),
+    inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 0.48),
+    inset 0 -1px 1.5px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* Specular Tactile Emerald Glass Button */
+.specular-emerald-btn {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #199a48 0%, #15803d 55%, #10642f 100%);
+  border: 1px solid rgba(134, 239, 172, 0.48);
+  box-shadow:
+    0 10px 22px -6px rgba(21, 128, 61, 0.45),
+    inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.48),
+    inset 0 -1.5px 1px 0 rgba(9, 56, 33, 0.42);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.specular-emerald-btn:hover:not(:disabled) {
+  background: linear-gradient(180deg, #188c42 0%, #0f5132 100%);
+  box-shadow:
+    0 14px 28px -6px rgba(21, 128, 61, 0.55),
+    inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 0.58);
+  transform: translateY(-1px);
+}
+.specular-emerald-btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+/* Holographic Glass Sheen & Flowing Liquid Shimmer */
+@keyframes hologramSweep {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.hologram-shimmer {
+  background-image: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.14) 0%,
+    rgba(255, 255, 255, 0.04) 38%,
+    rgba(134, 239, 172, 0.22) 50%,
+    rgba(255, 255, 255, 0.05) 62%,
+    rgba(255, 255, 255, 0.12) 100%
+  );
+  background-size: 220% 100%;
+  animation: hologramSweep 8s ease-in-out infinite;
+}
+
+@keyframes liquidWave {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.liquid-progress-active {
+  background: linear-gradient(
+    90deg,
+    #15803d 0%,
+    #22c55e 50%,
+    #15803d 100%
+  );
+  background-size: 200% 100%;
+  animation: liquidWave 2.6s ease infinite;
+}
+
+/* Tabular Numerals for NIM, Ticket Code, Currency, and Countdown */
+.font-tabular {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Subtle Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.5);
+}
